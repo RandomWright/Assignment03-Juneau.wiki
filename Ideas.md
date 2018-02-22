@@ -1,4 +1,3 @@
-# Ideas:
 <img src="https://github.com/RandomWright/Assignment03-Juneau/blob/master/ideas/idea1.png" alt="Page layout" width="300">
 <img src="https://github.com/RandomWright/Assignment03-Juneau/blob/master/ideas/idea2.png" alt="Page layout" width="300">
 
